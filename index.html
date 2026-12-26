@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Adeyemi portfolio site</title>
+<meta name="claude:search" content="A two-page personal portfolio website for a geospatial data analyst and GIS project manager, in teal and white. The home page has a teal gradient hero with a portrait card, an impact strip, icon competency cards, timelines for experience, education, certifications and talks, featured project cards, publication cards and contact; a second page lists all projects by category. Like an academic or developer CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="nav-wrap">
+  <nav aria-label="Main">
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme" type="button" aria-label="Switch light or dark mode"><i class="fa-solid fa-moon"></i></button>
+      <div class="share-wrap" id="share"></div>
+    </div>
+    <ul class="nav-links" id="links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a class="nav-cta" href="projects.html">Projects</a></li>
+    </ul>
+    <button class="menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </nav>
+</div>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div>
+      <p class="greeting">Hello, I'm</p>
+      <h1>Michael Adebisi Adeyemi</h1>
+      <p class="subtitle">Geospatial Data Analyst &amp; GIS Project Manager</p>
+      <p class="tagline">I plan and run large field-data and mapping programmes, then turn the results into spatial analyses, web maps and dashboards that help health, agriculture and environment teams across Nigeria make decisions.</p>
+      <div class="social-links" id="socials"></div>
+      <div class="cta-buttons">
+        <a class="btn" href="#experience">View CV</a>
+        <a class="btn" href="projects.html">Projects</a>
+        <a class="btn" href="#publications">Publications</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="hero-image"><div class="photo" id="photo"></div></div>
+  </div>
+</header>
+
+<div class="impact"><div class="impact-grid" id="impact"></div></div>
+
+<section class="section" id="skills">
+  <h2 class="section-title">Core Competencies &amp; Technical Capabilities</h2>
+  <div class="skills-grid" id="comp"></div>
+</section>
+
+<section class="section" id="experience">
+  <h2 class="section-title">Professional Experience</h2>
+  <div class="timeline" id="xp"></div>
+</section>
+
+<section class="section" id="education">
+  <h2 class="section-title">Education</h2>
+  <div class="timeline" id="edu"></div>
+</section>
+
+<section class="section" id="projects">
+  <h2 class="section-title">Featured Projects</h2>
+  <div class="projects-grid" id="featured"></div>
+  <div class="center"><a class="btn-solid" href="projects.html">Show More Projects <i class="fa-solid fa-arrow-right"></i></a></div>
+</section>
+
+<section class="section" id="publications">
+  <h2 class="section-title">Publications</h2>
+  <p class="section-intro">Research in spatial epidemiology, drought monitoring and mineral mapping.</p>
+  <div class="pub-list" id="pubs"></div>
+</section>
+
+<section class="section" id="certifications">
+  <h2 class="section-title">Certifications</h2>
+  <div class="timeline" id="certs"></div>
+</section>
+
+<section class="section" id="talks">
+  <h2 class="section-title">Conferences &amp; Talks</h2>
+  <div class="timeline" id="talkslist"></div>
+</section>
+
+<section class="section" id="awards">
+  <h2 class="section-title">Leadership, Honours &amp; Memberships</h2>
+  <div class="timeline" id="awardslist"></div>
+</section>
+
+<section class="section" id="contact">
+  <div class="contact-box">
+    <h2>Let's Work Together</h2>
+    <p>Open to GIS, remote sensing and data roles, consulting and research collaborations, including remote work.</p>
+    <p class="mail" id="mail"></p>
+    <div class="cta-buttons">
+      <button class="btn" type="button" data-copy="email"><i class="fa-regular fa-copy"></i> Copy email</button>
+      <a class="btn" id="li-btn" href="https://www.linkedin.com/" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+    </div>
+    <p id="copied" role="status"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© <span data-year></span> Michael Adebisi Adeyemi · Geospatial Data Analyst</p>
+</footer>
+
+<button class="to-top" id="top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

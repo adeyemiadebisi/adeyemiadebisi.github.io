@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Michael Adeyemi</title>
+<meta name="claude:search" content="The projects page of a geospatial data analyst's portfolio website, in teal and white. Project cards with teal pattern covers are grouped into GIS and remote sensing, development, data engineering and data analysis, each with a year, title, description, tools and a button.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="nav-wrap">
+  <nav aria-label="Main">
+    <div class="nav-actions">
+      <a class="home-btn" href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+    </div>
+    <ul class="nav-links" id="links">
+      <li><a href="#gis">GIS &amp; RS</a></li>
+      <li><a href="#dev">Development</a></li>
+      <li><a href="#eng">Data Engineering</a></li>
+      <li><a href="#ana">Data Analysis</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme" type="button" aria-label="Switch light or dark mode"><i class="fa-solid fa-moon"></i></button>
+      <span id="navsocial"></span>
+      <button class="menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+</div>
+
+<header class="page-head">
+  <h1>Projects</h1>
+  <p>Field programmes, satellite analysis, web apps, data pipelines and spatial research.</p>
+</header>
+
+<main id="catalog"></main>
+
+<footer>
+  <p>© <span data-year></span> Michael Adebisi Adeyemi · <a href="index.html">Back to home</a></p>
+</footer>
+
+<button class="to-top" id="top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
