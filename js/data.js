@@ -12,6 +12,7 @@ window.SITE = {
     github: "https://github.com/",           // replace with your GitHub URL
     scholar: ""                               // add Google Scholar / ResearchGate URL if you have one
   },
+  photo: "assets/michael-adeyemi.jpg",
   cv: "", // e.g. "assets/Michael-Adeyemi-CV.pdf" once you add the file
 
   stats: [
