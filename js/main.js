@@ -88,7 +88,7 @@ const hash = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0
 const rnd = (seed) => () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
 function cover(p) {
   const r = rnd(hash(p.id)), gid = "g" + p.id;
-  const tone = [["#0b3b39", "#0f766e"], ["#115e59", "#14b8a6"], ["#134e4a", "#0d9488"], ["#0f3f3b", "#0f766e"]][hash(p.id) % 4];
+  const tone = [["#1e1b4b", "#4338ca"], ["#312e81", "#6d28d9"], ["#2e1065", "#5b21b6"], ["#1e1b4b", "#3730a3"]][hash(p.id) % 4];
   let g = `<defs><linearGradient id="${gid}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${tone[0]}"/><stop offset="1" stop-color="${tone[1]}"/></linearGradient></defs><rect width="400" height="200" fill="url(#${gid})"/>`;
   if (p.cat === "gis") {
     const cx = 110 + r() * 180, cy = 60 + r() * 80, ph = r() * 6;
@@ -98,23 +98,23 @@ function cover(p) {
         const t = (i / 48) * Math.PI * 2, R = l * 16 * (1 + 0.2 * Math.sin(3 * t + ph) + 0.08 * Math.sin(5 * t + ph * 2));
         d += (i ? "L" : "M") + (cx + R * 1.6 * Math.cos(t)).toFixed(1) + " " + (cy + R * Math.sin(t)).toFixed(1);
       }
-      g += `<path d="${d}Z" fill="none" stroke="#a7f3ea" stroke-opacity="${l % 3 ? 0.28 : 0.6}" stroke-width="${l % 3 ? 1 : 1.6}"/>`;
+      g += `<path d="${d}Z" fill="none" stroke="#c7d2fe" stroke-opacity="${l % 3 ? 0.28 : 0.6}" stroke-width="${l % 3 ? 1 : 1.6}"/>`;
     }
   } else if (p.cat === "dev") {
-    for (let i = 0; i < 18; i++) { const x = r() * 400, y = r() * 200, s = 4 + r() * 16; g += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${s.toFixed(1)}" fill="#a7f3ea" fill-opacity="${(0.1 + r() * 0.25).toFixed(2)}"/>`; }
-    g += `<rect x="90" y="40" width="220" height="125" rx="10" fill="#ffffff" fill-opacity=".1" stroke="#a7f3ea" stroke-opacity=".5"/><rect x="90" y="40" width="220" height="20" rx="10" fill="#a7f3ea" fill-opacity=".2"/>`;
-    for (let i = 0; i < 4; i++) g += `<rect x="106" y="${74 + i * 20}" width="${50 + r() * 120}" height="7" rx="3" fill="#a7f3ea" fill-opacity=".5"/>`;
+    for (let i = 0; i < 18; i++) { const x = r() * 400, y = r() * 200, s = 4 + r() * 16; g += `<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${s.toFixed(1)}" fill="#c7d2fe" fill-opacity="${(0.1 + r() * 0.25).toFixed(2)}"/>`; }
+    g += `<rect x="90" y="40" width="220" height="125" rx="10" fill="#ffffff" fill-opacity=".1" stroke="#c7d2fe" stroke-opacity=".5"/><rect x="90" y="40" width="220" height="20" rx="10" fill="#c7d2fe" fill-opacity=".2"/>`;
+    for (let i = 0; i < 4; i++) g += `<rect x="106" y="${74 + i * 20}" width="${50 + r() * 120}" height="7" rx="3" fill="#c7d2fe" fill-opacity=".5"/>`;
   } else if (p.cat === "eng") {
     const w = 34, h = 30;
     for (let row = 0; row < 8; row++) for (let col = 0; col < 14; col++) {
       const x = col * w * 0.87 + (row % 2) * w * 0.435 - 10, y = row * h * 0.75 - 10;
       const pts = [0, 1, 2, 3, 4, 5].map((k) => { const a = Math.PI / 3 * k + Math.PI / 6; return (x + 16 * Math.cos(a)).toFixed(1) + "," + (y + 16 * Math.sin(a)).toFixed(1); }).join(" ");
-      g += `<polygon points="${pts}" fill="#a7f3ea" fill-opacity="${(0.05 + r() * 0.3).toFixed(2)}"/>`;
+      g += `<polygon points="${pts}" fill="#c7d2fe" fill-opacity="${(0.05 + r() * 0.3).toFixed(2)}"/>`;
     }
   } else {
     for (let i = 0; i < 14; i++) for (let j = 0; j < 7; j++) {
       const v = Math.max(0, Math.min(1, 0.5 + 0.45 * Math.sin(i / 2.4 + 1) * Math.cos(j / 1.7 - 1) + (r() - 0.5) * 0.25));
-      g += `<rect x="${4 + i * 28.3}" y="${4 + j * 28}" width="25" height="25" fill="#a7f3ea" fill-opacity="${(0.06 + v * 0.55).toFixed(2)}"/>`;
+      g += `<rect x="${4 + i * 28.3}" y="${4 + j * 28}" width="25" height="25" fill="#c7d2fe" fill-opacity="${(0.06 + v * 0.55).toFixed(2)}"/>`;
     }
   }
   return `<svg class="project-image" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${g}</svg>`;
