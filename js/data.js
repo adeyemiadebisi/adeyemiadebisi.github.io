@@ -3,8 +3,8 @@
 window.SITE = {
   name: "Michael Adebisi Adeyemi",
   short: "Michael Adeyemi",
-  title: "Geospatial Data Analyst · GIS Project Manager",
-  mission: "I plan and run large field-data and mapping programmes, then turn the results into spatial analyses, web maps and dashboards that help health, agriculture and environment teams across Nigeria make decisions.",
+  title: "Remote Sensing & GIS Specialist · Geospatial Data Analyst · Geo-Web Developer",
+  mission: "I'm a Remote Sensing and GIS professional who combines satellite analysis, spatial data science and geo-web development to solve real-world problems in public health, agriculture, environment and urban planning. I have led 75+ GIS projects across Nigeria, from NASA Harvest crop mapping to vaccination and disease surveillance, turning field and satellite data into maps, dashboards and web apps that people can act on.",
   location: "Ikorodu, Lagos, Nigeria",
   email: "adeyemi.adebisimichael@gmail.com",
   links: {
