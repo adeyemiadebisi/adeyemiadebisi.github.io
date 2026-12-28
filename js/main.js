@@ -83,7 +83,7 @@ if (top) {
   top.addEventListener("click", () => scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }));
 }
 
-/* ---------- generated teal project covers ---------- */
+/* ---------- generated project covers (used when a project has no image) ---------- */
 const hash = (s) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
 const rnd = (seed) => () => ((seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296);
 function cover(p) {
