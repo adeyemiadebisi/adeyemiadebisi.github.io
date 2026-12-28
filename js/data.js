@@ -8,8 +8,8 @@ window.SITE = {
   location: "Ikorodu, Lagos, Nigeria",
   email: "adeyemi.adebisimichael@gmail.com",
   links: {
-    linkedin: "https://www.linkedin.com/",   // replace with your profile URL
-    github: "https://github.com/",           // replace with your GitHub URL
+    linkedin: "https://www.linkedin.com/in/michael-adebisi-adeyemi-ba8154166/",
+    github: "https://github.com/adeyemiadebisi",
     scholar: ""                               // add Google Scholar / ResearchGate URL if you have one
   },
   photo: "assets/michael-adeyemi.jpg",
@@ -35,28 +35,50 @@ window.SITE = {
 
   experience: [
     { when: "Apr 2025 — present", role: "Associate Manager, GIS/Data Analyst (Consultant)", org: "eHealth Africa", points: [
-      "Design and deploy ODK/KoboToolbox forms with geospatial fields and validation for mortality, AMR, pharmacy and census surveys; test forms before launch.",
-      "Write SOPs, train field staff and oversee data quality across the full data lifecycle.",
-      "Build ETL pipelines and dashboards using cloud platforms, Esri tools and Power BI.",
-      "Projects: mortality and AMR in Kano, AMR in Jigawa, mass drug administration in Kano."] },
+      "Design and deploy ODK/KoboToolbox forms with geospatial fields and validation constraints for mortality, antimicrobial resistance (AMR), pharmacy, census and assessment surveys.",
+      "Test every form thoroughly before deployment to make sure it holds up in the field.",
+      "Write SOPs and train field staff so data is collected the same way everywhere.",
+      "Oversee data quality and the full data lifecycle: secure collection, storage and retrieval.",
+      "Run spatial analyses and build geospatial models, keeping data accurate, compliant and in scalable repositories.",
+      "Build and maintain ETL pipelines and data quality frameworks on cloud platforms (AWS, Azure, GCP), Esri tools and Power BI.",
+      "Deliver insights through dashboards, reports and visualisations.",
+      "Projects: mortality and AMR in Kano, AMR in Jigawa, and mass drug administration in Kano (SARMAAN II)."] },
     { when: "Feb 2021 — present", role: "GIS Project Manager", org: "Milsat Technologies Ltd", points: [
       "Planned and delivered 75+ GIS projects, covering scope, budget and timelines.",
-      "Managed over a billion data records collected by 5,000+ field collectors in agriculture, environment and health.",
-      "Led a team of 60+ GIS analysts, cartographers and data scientists; ran quality control on datasets, maps and visualisations.",
-      "Built web maps and monitoring dashboards for technical and non-technical audiences."] },
+      "Work with internal teams to set project requirements and objectives; track progress and clear roadblocks so projects finish on time.",
+      "Managed over a billion data records collected by 5,000+ field collectors in agriculture, environment and health, and integrated them into the GIS database to agreed standards.",
+      "Built web maps and monitoring dashboards for technical and non-technical audiences, following cartographic best practice.",
+      "Ran geoprocessing, spatial modelling and statistical analysis to find patterns and trends that support decisions.",
+      "Led a team of 60+ GIS analysts, cartographers and data scientists, and reported progress to stakeholders and senior management.",
+      "Ran quality control on the team's spatial datasets, maps and visualisations.",
+      "Field coordinator for the US-CDC zero-dose vaccination mapping and NASA Harvest “Helmets” crop labelling projects."] },
     { when: "2 weeks", role: "GIS Project Manager (Consultant)", org: "Direct Consulting and Logistics Ltd", points: [
-      "SHARP (HPV vaccination and adolescent health research): kept the state dashboard in sync with the enumeration app, checked incoming data and trained enumerators in the field."] },
+      "SHARP (Strengthening HPV Vaccination and Adolescent Health Research Programme): kept the state dashboard fully working and in sync with the Enumeration Pad app.",
+      "Monitored incoming data for real-time integration and accurate reporting; joined strategy meetings to improve enumeration and advised on enumeration planning.",
+      "Delivered on-the-spot and refresher training on the dashboard and Enumeration Pad, and helped prepare training materials.",
+      "Checked field data for completeness and accuracy, made spot checks during enumeration, and fixed data and app problems reported by field staff."] },
     { when: "Nov 2020 — Jan 2021", role: "GIS Support Staff", org: "Power Build Nigeria Ltd", points: [
-      "Helped build an enterprise geodatabase and document management system on SQL Server for the Department of Urban and Regional Planning, Federal Ministry of Works and Housing.",
-      "Support trainer for two weeks of enterprise geodatabase, EDMS and ArcGIS Online training."] },
+      "Helped create the enterprise geospatial infrastructure for the Department of Urban and Regional Planning, Federal Ministry of Works and Housing.",
+      "Helped design and implement an enterprise geodatabase and document management system on SQL Server for storing, archiving and retrieving digital building plans.",
+      "Helped deploy an advanced GIS analysis workstation and standard workflows for data management, analysis, visualisation and maintenance.",
+      "Support trainer for two weeks of advanced training: enterprise geodatabases, the custom EDMS application and ArcGIS Online administration.",
+      "Supported the deployed system for three months, handing over skills so department staff could run and manage it."] },
     { when: "Mar 2020 — Mar 2021", role: "GIS Project Assistant", org: "Spatial Layer Limited", points: [
-      "Abaji customer enumeration with Survey123, and building enumeration for the World Bank–funded Abia State SFTAS programme, where I led a team of five GIS analysts.",
-      "Supported cadastral mapping and land administration projects."] },
+      "Abaji customer enumeration: profiled customers using Esri Survey123.",
+      "Building enumeration for the World Bank–funded Abia State SFTAS programme, where I led a team of five GIS analysts.",
+      "Helped plan and run cadastral mapping and land administration projects, making sure spatial data was collected and integrated accurately.",
+      "Worked with GIS analysts and field survey teams to improve geospatial workflows for land administration."] },
     { when: "Mar 2020 — Mar 2021", role: "GIS Analyst (NYSC)", org: "Nigerian Meteorological Agency (NiMet)", points: [
-      "Mapped temperature, rainfall and extreme weather trends; produced geospatial products for drought monitoring and early warning."] },
+      "Used GIS to analyse climate change patterns: temperature variation, rainfall trends and extreme weather events.",
+      "Processed and visualised meteorological data to monitor climate changes and where they occur.",
+      "Supported climate impact assessments by mapping vulnerable areas and modelling future climate scenarios.",
+      "Produced geospatial products for drought monitoring, early warning and environmental reporting."] },
     { when: "Jun 2018 — Dec 2019", role: "Intern", org: "Practical GIS International", points: [
-      "Supplied and processed high-resolution imagery for the National Population Commission's enumeration area demarcation.",
-      "Ad hoc staff for USAID and the Society for Family Health, mapping hotspots across Abuja's local governments."] }
+      "Supplied high-resolution satellite imagery for the National Population Commission's enumeration area demarcation.",
+      "Processed and analysed geospatial data so census boundaries were drawn accurately, and prepared maps and datasets for enumeration planning.",
+      "Set up and maintained the geographic files, databases and records for mapping projects.",
+      "Ad hoc staff for USAID and the Society for Family Health, mapping hotspots across all of Abuja's local governments.",
+      "Georeferenced and digitised satellite imagery and built a file geodatabase."] }
   ],
 
   education: [
