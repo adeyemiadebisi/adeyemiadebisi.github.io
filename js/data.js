@@ -105,7 +105,7 @@ window.SITE = {
       title: "Tree health monitoring dashboard",
       text: "An interactive Esri web map and dashboard that tracks tree health over time using EVI, LAI, NDVI and NDMI.",
       more: "Built to support environmental monitoring, forest management and sustainable land use by tracking changes in tree condition over time.",
-      tools: ["ArcGIS Dashboards", "Web Map", "Vegetation indices"], link: "" },
+      tools: ["ArcGIS Dashboards", "Web Map", "Vegetation indices"], link: "https://milsat.maps.arcgis.com/apps/dashboards/6af06d2657914369a3e774d3a9781a8b", linkText: "View Dashboard" },
     { id: "zerodose", cat: "gis", featured: true, meta: "US-CDC · Milsat Technologies · Niger State",
       title: "Mapping zero-dose children in Niger State",
       text: "Mapped children aged 0–5 who had never received a vaccine, starting in Gbakogi Ward, Katcha LGA, then expanding to Rafi, Mariga and Kontagora LGAs.",
@@ -150,7 +150,8 @@ window.SITE = {
       title: "SARMAAN II data pipelines",
       text: "Data collection and ETL for the safety and antimicrobial resistance study of azithromycin mass drug administration in children aged 1–59 months.",
       more: "Partnered with NIMR and state governments across 11 northern states. Forms, validation, pipelines and dashboards for Kano and Jigawa.",
-      tools: ["ODK / Kobo", "ETL", "Power BI"], link: "" },
+      tools: ["ODK / Kobo", "ETL", "Power BI"], link: "",
+      links: [["Kano dashboard", "https://app.powerbi.com/view?r=eyJrIjoiODA3ZTU4YmItYjQ2OS00MjUxLTkyYzQtY2ZiYWY2MWMzYjM1IiwidCI6IjE0NjYyNDQ1LWY4NjktNDc5OS1hNjlhLTA4Zjk2YzA4ZGQ3NiIsImMiOjZ9"], ["Jigawa dashboard", "https://app.powerbi.com/view?r=eyJrIjoiNDk2MzcxMGYtOWU5Ny00NjIyLWFkNzAtY2YyYzNlYzQ4MjBhIiwidCI6IjE0NjYyNDQ1LWY4NjktNDc5OS1hNjlhLTA4Zjk2YzA4ZGQ3NiIsImMiOjZ9"], ["Kano MDA dashboard", "https://eha.maps.arcgis.com/apps/dashboards/07cd5924aea94928a94cd5392ecec64a"]] },
     { id: "edms", cat: "eng", meta: "2020 — 2021 · Federal Ministry of Works and Housing",
       title: "Enterprise geodatabase & EDMS",
       text: "Enterprise geodatabase and document management system on SQL Server for digital building plans, with staff training.",
@@ -171,21 +172,21 @@ window.SITE = {
     { id: "wnv", cat: "ana", meta: "2024 · EMCEI & GGT conferences",
       title: "West Nile virus incidence, New Mexico",
       text: "A five-year spatial analysis of West Nile virus incidence using Poisson kriging.",
-      more: "", tools: ["Poisson kriging", "Spatial epidemiology"], link: "" },
+      more: "", tools: ["Poisson kriging", "Spatial epidemiology"], link: "https://drive.google.com/file/d/1J_9hTcicagUsKg4qScHJl1nEx1TbpEYg/view?usp=sharing", linkText: "Read Paper" },
     { id: "obesity", cat: "ana", meta: "2024 · EMCEI conference",
       title: "Determinants of adolescent obesity, New Mexico",
       text: "Community-level determinants of adolescent obesity using a Bayesian belief network.",
-      more: "", tools: ["Belief networks", "AI"], link: "" },
+      more: "", tools: ["Belief networks", "AI"], link: "https://drive.google.com/file/d/1mMn4uL6YR5jlV_zi5xkZz9xMkxlUHR60/view?usp=sharing", linkText: "Read Paper" },
     { id: "smoking", cat: "ana", meta: "Dec 2024 · MedLIFE, Istanbul",
       title: "Smoking behaviour in New Mexico school districts",
       text: "Spatial dependence and determinants of smoking behaviour using spatial lag models.",
-      more: "", tools: ["Spatial lag models", "Regression"], link: "" }
+      more: "", tools: ["Spatial lag models", "Regression"], link: "https://drive.google.com/file/d/1734525R8w7nK7ACv1X705S3hBwaWA1FA/view?usp=sharing", linkText: "Read Paper" }
   ],
 
   publications: [
-    { title: "Spatial dependence and determinants of smoking behavior in New Mexico school districts: an application of spatial lag models", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "Mediterranean Life Science Union (MedLIFE) Annual Meeting, Istanbul · Dec 2024", link: "" },
-    { title: "Elucidating community-level determinants of adolescent obesity in New Mexico: an artificial intelligence approach using belief network", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "6th Euro-Mediterranean Conference for Environmental Integration (EMCEI) · May 2024", link: "" },
-    { title: "Modeling the spatial incidence of West Nile virus in New Mexico: a 5-year analysis using Poisson kriging and mean squared error assessment", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "EMCEI · May 2024, and COEUS Institute GGT Conference · Feb 2024", link: "" },
+    { title: "Spatial dependence and determinants of smoking behavior in New Mexico school districts: an application of spatial lag models", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "Mediterranean Life Science Union (MedLIFE) Annual Meeting, Istanbul · Dec 2024", link: "https://drive.google.com/file/d/1734525R8w7nK7ACv1X705S3hBwaWA1FA/view?usp=sharing" },
+    { title: "Elucidating community-level determinants of adolescent obesity in New Mexico: an artificial intelligence approach using belief network", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "6th Euro-Mediterranean Conference for Environmental Integration (EMCEI) · May 2024", link: "https://drive.google.com/file/d/1mMn4uL6YR5jlV_zi5xkZz9xMkxlUHR60/view?usp=sharing" },
+    { title: "Modeling the spatial incidence of West Nile virus in New Mexico: a 5-year analysis using Poisson kriging and mean squared error assessment", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "EMCEI · May 2024, and COEUS Institute GGT Conference · Feb 2024", link: "https://drive.google.com/file/d/1J_9hTcicagUsKg4qScHJl1nEx1TbpEYg/view?usp=sharing" },
     { title: "Geospatial mapping of iron ore deposits in Itakpe mineralized zone, Kogi State, North Central Nigeria", authors: "Akinwumiju A.S. & Adeyemi M.A.", venue: "B.Tech. thesis, Federal University of Technology, Akure · 2019", link: "" }
   ],
 

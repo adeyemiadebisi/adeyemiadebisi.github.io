@@ -130,7 +130,8 @@ function card(p) {
       ${p.more ? `<p class="project-extra" hidden>${esc(p.more)}</p>` : ""}
       <div class="project-tags">${p.tools.map((t) => `<span>${esc(t)}</span>`).join("")}</div>
       <div class="project-acts">
-        ${p.link ? `<a class="btn-solid" href="${esc(p.link)}" rel="noopener">View Project <i class="fa-solid fa-arrow-right"></i></a>` : ""}
+        ${p.link ? `<a class="btn-solid" href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.linkText || "View Project")} <i class="fa-solid fa-arrow-up-right-from-square"></i></a>` : ""}
+        ${(p.links || []).map(([label, url]) => `<a class="btn-solid" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} <i class="fa-solid fa-arrow-up-right-from-square"></i></a>`).join("")}
         ${p.more ? `<button class="btn-line" type="button" data-more aria-expanded="false">Read more</button>` : ""}
       </div>
     </div>
@@ -170,7 +171,7 @@ if ($("home")) {
   $("featured").innerHTML = S.projects.filter((p) => p.featured).slice(0, 6).map(card).join("");
 
   $("pubs").innerHTML = S.publications.map((p) => `<article class="pub-card">
-    <h3>${p.link ? `<a href="${esc(p.link)}" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>
+    <h3>${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>
     <span class="pub-badge">${/thesis/i.test(p.venue) ? "Thesis" : "Conference paper"}</span>
     <div class="pub-authors">${esc(p.authors)}</div>
     <div class="pub-venue">${esc(p.venue)}</div></article>`).join("");
