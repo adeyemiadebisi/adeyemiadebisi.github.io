@@ -141,7 +141,7 @@ window.SITE = {
     { id: "vaccination", cat: "dev", meta: "FastAPI · React",
       title: "Vaccination coverage dashboard",
       text: "An interactive dashboard for tracking vaccination activity by area, with filters, charts and a map.",
-      more: "", tools: ["FastAPI", "React"], link: "" },
+      more: "", tools: ["FastAPI", "React"], link: "https://vaccination-monitoring-dashboard.vercel.app/", linkText: "View Dashboard" },
     { id: "puapi", cat: "dev", meta: "Python · FastAPI",
       title: "Polling unit search API",
       text: "A searchable API over a national polling unit dataset, filterable by state, LGA and ward.",
