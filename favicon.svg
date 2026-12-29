@@ -7,7 +7,5 @@
     </linearGradient>
   </defs>
   <rect width="64" height="64" rx="14" fill="url(#g)"/>
-  <text x="29" y="44" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="27" font-weight="800" fill="#fff" letter-spacing="-1">MA</text>
-  <path d="M53 22c-3.5-4.6-5-7-5-9.4a5 5 0 0 1 10 0c0 2.4-1.5 4.8-5 9.4z" fill="#fcd34d"/>
-  <circle cx="53" cy="12.6" r="1.9" fill="#1e1b4b"/>
+  <text x="32" y="40.5" text-anchor="middle" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="22" font-weight="800" fill="#fff" letter-spacing="-.5">AMA</text>
 </svg>
