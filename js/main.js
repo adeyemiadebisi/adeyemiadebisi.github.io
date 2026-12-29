@@ -122,7 +122,7 @@ function cover(p) {
 
 function card(p) {
   return `<article class="project-card" id="p-${esc(p.id)}">
-    ${p.image ? `<img class="project-image" src="${esc(p.image)}" alt="${esc(p.title)}" style="object-fit:cover">` : cover(p)}
+    ${p.image ? `<img class="project-image" src="${esc(p.image)}" alt="${esc(p.title)}" style="object-fit:cover;object-position:top">` : cover(p)}
     <div class="project-content">
       <span class="project-date">${esc(p.meta)}</span>
       <h3 class="project-title">${esc(p.title)}</h3>
@@ -170,7 +170,9 @@ if ($("home")) {
 
   $("featured").innerHTML = S.projects.filter((p) => p.featured).slice(0, 6).map(card).join("");
 
-  $("pubs").innerHTML = S.publications.map((p) => `<article class="pub-card">
+  $("pubs").innerHTML = S.publications.map((p) => `<article class="pub-card${p.image ? " has-thumb" : ""}">
+    ${p.image ? (p.link ? `<a class="pub-thumb" href="${esc(p.link)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">` : `<div class="pub-thumb">`)
+      + `<img src="${esc(p.image)}" alt="" loading="lazy">` + (p.link ? `</a>` : `</div>`) : ""}
     <h3>${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>
     <span class="pub-badge">${/thesis/i.test(p.venue) ? "Thesis" : "Conference paper"}</span>
     <div class="pub-authors">${esc(p.authors)}</div>

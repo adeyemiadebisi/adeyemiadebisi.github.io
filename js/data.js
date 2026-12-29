@@ -131,7 +131,7 @@ window.SITE = {
     { id: "itakpe", cat: "gis", meta: "2019 · B.Tech. thesis, FUTA",
       title: "Mapping iron ore deposits, Itakpe",
       text: "Geospatial mapping of iron ore deposits in the Itakpe mineralised zone, Kogi State.",
-      more: "", tools: ["Remote sensing", "Geology"], link: "" },
+      more: "", tools: ["Remote sensing", "Geology"], link: "", image: "assets/papers/itakpe.svg" },
 
     { id: "livestock", cat: "dev", featured: true, meta: "FastAPI · React · Vercel",
       title: "Livestock disease surveillance platform",
@@ -173,22 +173,22 @@ window.SITE = {
     { id: "wnv", cat: "ana", meta: "2024 · EMCEI & GGT conferences",
       title: "West Nile virus incidence, New Mexico",
       text: "A five-year spatial analysis of West Nile virus incidence using Poisson kriging.",
-      more: "", tools: ["Poisson kriging", "Spatial epidemiology"], link: "https://drive.google.com/file/d/1J_9hTcicagUsKg4qScHJl1nEx1TbpEYg/view?usp=sharing", linkText: "Read Paper" },
+      more: "", tools: ["Poisson kriging", "Spatial epidemiology"], link: "https://drive.google.com/file/d/1J_9hTcicagUsKg4qScHJl1nEx1TbpEYg/view?usp=sharing", linkText: "Read Paper", image: "assets/papers/west-nile.jpg" },
     { id: "obesity", cat: "ana", meta: "2024 · EMCEI conference",
       title: "Determinants of adolescent obesity, New Mexico",
       text: "Community-level determinants of adolescent obesity using a Bayesian belief network.",
-      more: "", tools: ["Belief networks", "AI"], link: "https://drive.google.com/file/d/1mMn4uL6YR5jlV_zi5xkZz9xMkxlUHR60/view?usp=sharing", linkText: "Read Paper" },
+      more: "", tools: ["Belief networks", "AI"], link: "https://drive.google.com/file/d/1mMn4uL6YR5jlV_zi5xkZz9xMkxlUHR60/view?usp=sharing", linkText: "Read Paper", image: "assets/papers/obesity.jpg" },
     { id: "smoking", cat: "ana", meta: "Dec 2024 · MedLIFE, Istanbul",
       title: "Smoking behaviour in New Mexico school districts",
       text: "Spatial dependence and determinants of smoking behaviour using spatial lag models.",
-      more: "", tools: ["Spatial lag models", "Regression"], link: "https://drive.google.com/file/d/1734525R8w7nK7ACv1X705S3hBwaWA1FA/view?usp=sharing", linkText: "Read Paper" }
+      more: "", tools: ["Spatial lag models", "Regression"], link: "https://drive.google.com/file/d/1734525R8w7nK7ACv1X705S3hBwaWA1FA/view?usp=sharing", linkText: "Read Paper", image: "assets/papers/smoking.svg" }
   ],
 
   publications: [
-    { title: "Spatial dependence and determinants of smoking behavior in New Mexico school districts: an application of spatial lag models", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "Mediterranean Life Science Union (MedLIFE) Annual Meeting, Istanbul · Dec 2024", link: "https://drive.google.com/file/d/1734525R8w7nK7ACv1X705S3hBwaWA1FA/view?usp=sharing" },
-    { title: "Elucidating community-level determinants of adolescent obesity in New Mexico: an artificial intelligence approach using belief network", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "6th Euro-Mediterranean Conference for Environmental Integration (EMCEI) · May 2024", link: "https://drive.google.com/file/d/1mMn4uL6YR5jlV_zi5xkZz9xMkxlUHR60/view?usp=sharing" },
-    { title: "Modeling the spatial incidence of West Nile virus in New Mexico: a 5-year analysis using Poisson kriging and mean squared error assessment", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "EMCEI · May 2024, and COEUS Institute GGT Conference · Feb 2024", link: "https://drive.google.com/file/d/1J_9hTcicagUsKg4qScHJl1nEx1TbpEYg/view?usp=sharing" },
-    { title: "Geospatial mapping of iron ore deposits in Itakpe mineralized zone, Kogi State, North Central Nigeria", authors: "Akinwumiju A.S. & Adeyemi M.A.", venue: "B.Tech. thesis, Federal University of Technology, Akure · 2019", link: "" }
+    { title: "Spatial dependence and determinants of smoking behavior in New Mexico school districts: an application of spatial lag models", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "Mediterranean Life Science Union (MedLIFE) Annual Meeting, Istanbul · Dec 2024", link: "https://drive.google.com/file/d/1734525R8w7nK7ACv1X705S3hBwaWA1FA/view?usp=sharing", image: "assets/papers/smoking.svg" },
+    { title: "Elucidating community-level determinants of adolescent obesity in New Mexico: an artificial intelligence approach using belief network", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "6th Euro-Mediterranean Conference for Environmental Integration (EMCEI) · May 2024", link: "https://drive.google.com/file/d/1mMn4uL6YR5jlV_zi5xkZz9xMkxlUHR60/view?usp=sharing", image: "assets/papers/obesity.jpg" },
+    { title: "Modeling the spatial incidence of West Nile virus in New Mexico: a 5-year analysis using Poisson kriging and mean squared error assessment", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "EMCEI · May 2024, and COEUS Institute GGT Conference · Feb 2024", link: "https://drive.google.com/file/d/1J_9hTcicagUsKg4qScHJl1nEx1TbpEYg/view?usp=sharing", image: "assets/papers/west-nile.jpg" },
+    { title: "Geospatial mapping of iron ore deposits in Itakpe mineralized zone, Kogi State, North Central Nigeria", authors: "Akinwumiju A.S. & Adeyemi M.A.", venue: "B.Tech. thesis, Federal University of Technology, Akure · 2019", link: "", image: "assets/papers/itakpe.svg" }
   ],
 
   certifications: [
