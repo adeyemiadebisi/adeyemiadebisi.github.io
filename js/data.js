@@ -45,7 +45,7 @@ window.SITE = {
       "Run spatial analyses and build geospatial models, keeping data accurate, compliant and in scalable repositories.",
       "Build and maintain ETL pipelines and data quality frameworks on cloud platforms (AWS, Azure, GCP), Esri tools and Power BI.",
       "Deliver insights through dashboards, reports and visualisations.",
-      "Projects: mortality and AMR in Kano, AMR in Jigawa, and mass drug administration in Kano (SARMAAN II)."] },
+      "Projects: mortality and AMR in Kano, AMR in Jigawa, Kano, Sokoto, Gombe and Kebbi, and mass drug administration in Kano, Gombe, Sokoto and Kebbi (SARMAAN II)."] },
     { when: "Feb 2021 — present", role: "GIS Project Manager", org: "Milsat Technologies Ltd", points: [
       "Planned and delivered 75+ GIS projects, covering scope, budget and timelines.",
       "Work with internal teams to set project requirements and objectives; track progress and clear roadblocks so projects finish on time.",
@@ -153,10 +153,10 @@ window.SITE = {
       text: "A searchable API over a national polling unit dataset, filterable by state, LGA and ward.",
       more: "", tools: ["FastAPI", "Python"], link: "", image: "assets/projects/puapi.svg" },
 
-    { id: "sarmaan", cat: "eng", featured: true, meta: "2025 · eHealth Africa · Kano & Jigawa",
+    { id: "sarmaan", cat: "eng", featured: true, meta: "2025 · eHealth Africa · Kano, Jigawa, Sokoto, Gombe & Kebbi",
       title: "SARMAAN II data pipelines",
       text: "Data collection and ETL for the safety and antimicrobial resistance study of azithromycin mass drug administration in children aged 1–59 months.",
-      more: "Partnered with NIMR and state governments across 11 northern states. Forms, validation, pipelines and dashboards for Kano and Jigawa.",
+      more: "Partnered with NIMR and state governments across 11 northern states. Forms, validation, pipelines and dashboards for mortality and AMR in Kano; AMR in Jigawa, Kano, Sokoto, Gombe and Kebbi; and mass drug administration in Kano, Gombe, Sokoto and Kebbi.",
       tools: ["ODK / Kobo", "ETL", "Power BI"], link: "", image: "assets/projects/sarmaan-kano.jpg",
       links: [["Kano dashboard", "https://app.powerbi.com/view?r=eyJrIjoiODA3ZTU4YmItYjQ2OS00MjUxLTkyYzQtY2ZiYWY2MWMzYjM1IiwidCI6IjE0NjYyNDQ1LWY4NjktNDc5OS1hNjlhLTA4Zjk2YzA4ZGQ3NiIsImMiOjZ9"], ["Jigawa dashboard", "https://app.powerbi.com/view?r=eyJrIjoiNDk2MzcxMGYtOWU5Ny00NjIyLWFkNzAtY2YyYzNlYzQ4MjBhIiwidCI6IjE0NjYyNDQ1LWY4NjktNDc5OS1hNjlhLTA4Zjk2YzA4ZGQ3NiIsImMiOjZ9"]] },
     { id: "edms", cat: "eng", meta: "2020 — 2021 · Federal Ministry of Works and Housing",
