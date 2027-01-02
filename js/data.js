@@ -169,7 +169,8 @@ window.SITE = {
     { id: "drought", cat: "ana", meta: "In progress · M.Sc. thesis",
       title: "Drought monitoring & prediction, Yobe State",
       text: "Spatio-temporal monitoring and machine-learning prediction of meteorological and agricultural drought using SPEI, VHI, EVI and crop yield.",
-      more: "", tools: ["SPEI", "VHI", "Machine learning"], link: "", image: "assets/projects/drought.svg" },
+      more: "Published: “Integrating vegetation health indices and machine learning for early prediction of agricultural drought”, Hydrological Sciences Journal, Oct 2026. XGBoost reached 86.9% accuracy; all three models point to the northern LGAs as the highest-risk zone by 2030.",
+      tools: ["SPEI", "VHI", "Machine learning"], link: "https://www.tandfonline.com/doi/full/10.1080/02626667.2026.2740781", linkText: "Read Paper", image: "assets/projects/drought.svg" },
     { id: "wnv", cat: "ana", meta: "2024 · EMCEI & GGT conferences",
       title: "West Nile virus incidence, New Mexico",
       text: "A five-year spatial analysis of West Nile virus incidence using Poisson kriging.",
@@ -185,6 +186,7 @@ window.SITE = {
   ],
 
   publications: [
+    { title: "Integrating vegetation health indices and machine learning for early prediction of agricultural drought", authors: "Badru G., Odunuga S. & Adeyemi M.A.", venue: "Hydrological Sciences Journal (Taylor & Francis) · Oct 2026 · doi:10.1080/02626667.2026.2740781", type: "Journal article", link: "https://www.tandfonline.com/doi/full/10.1080/02626667.2026.2740781", image: "assets/papers/drought-hsj.jpg" },
     { title: "Spatial dependence and determinants of smoking behavior in New Mexico school districts: an application of spatial lag models", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "Mediterranean Life Science Union (MedLIFE) Annual Meeting, Istanbul · Dec 2024", link: "https://drive.google.com/file/d/1734525R8w7nK7ACv1X705S3hBwaWA1FA/view?usp=sharing", image: "assets/papers/smoking.svg" },
     { title: "Elucidating community-level determinants of adolescent obesity in New Mexico: an artificial intelligence approach using belief network", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "6th Euro-Mediterranean Conference for Environmental Integration (EMCEI) · May 2024", link: "https://drive.google.com/file/d/1mMn4uL6YR5jlV_zi5xkZz9xMkxlUHR60/view?usp=sharing", image: "assets/papers/obesity.jpg" },
     { title: "Modeling the spatial incidence of West Nile virus in New Mexico: a 5-year analysis using Poisson kriging and mean squared error assessment", authors: "Okeke O.J., Adeyemi M.A., et al.", venue: "EMCEI · May 2024, and COEUS Institute GGT Conference · Feb 2024", link: "https://drive.google.com/file/d/1J_9hTcicagUsKg4qScHJl1nEx1TbpEYg/view?usp=sharing", image: "assets/papers/west-nile.jpg" },
