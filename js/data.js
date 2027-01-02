@@ -15,6 +15,21 @@ window.SITE = {
   photo: "assets/michael-adeyemi.jpg",
   cv: "", // e.g. "assets/Michael-Adeyemi-CV.pdf" once you add the file
 
+  // Spotlight shown near the top of both pages. Change id to feature a different project.
+  current: {
+    id: "vaccination",
+    status: "Current project",
+    title: "Ama Geospatial Dashboard Monitoring System",
+    image: "assets/projects/ama-platform.jpg", // screenshot of the live platform
+    text: "What started as a vaccination coverage dashboard is now a multi-project monitoring platform I am building and running. Each field data project gets its own dashboard and map, with secure sign-in and live updates.",
+    points: [
+      "Projects, each with its own dashboard, map and widget builder",
+      "Data validation by assigned area, with role-based accounts",
+      "Live sync from ArcGIS Online feature services",
+      "FastAPI + React + PostgreSQL, deployed on Vercel"
+    ]
+  },
+
   stats: [
     ["75+", "GIS project plans delivered"],
     ["5,000+", "field data collectors managed"],

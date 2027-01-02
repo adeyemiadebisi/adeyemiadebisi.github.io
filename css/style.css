@@ -105,6 +105,23 @@ nav { max-width: 1280px; margin: 0 auto; padding: .7rem max(2rem, 16px); display
 .btn-line { display: inline-flex; align-items: center; gap: .5rem; background: none; color: var(--primary); font-weight: 700; font-size: .9rem; padding: .55rem 1.1rem; border-radius: .5rem; border: 2px solid var(--primary); cursor: pointer; }
 .btn-line:hover { background: var(--primary); color: #fff; }
 
+/* current-project spotlight */
+.section.current { padding-top: 2rem; padding-bottom: 1.5rem; }
+.spotlight { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); background: var(--card); border: 2px solid var(--primary); border-radius: 1rem; overflow: hidden; box-shadow: 0 22px 44px -26px #4338ca99; }
+/* contain + a backdrop matching the screenshot's edge colour, so nothing is cropped at any card height */
+.spotlight-media { display: flex; align-items: center; background: #240710; }
+.spotlight-media img, .spotlight-media svg { width: 100%; height: 100%; min-height: 280px; object-fit: contain; display: block; }
+.spotlight-body { padding: 1.75rem 1.75rem 1.5rem; display: flex; flex-direction: column; gap: .7rem; }
+.spotlight-body h2 { font-size: clamp(1.25rem, 2.4vw, 1.6rem); line-height: 1.25; }
+.spotlight-body p { color: var(--text2); font-size: .95rem; }
+.spotlight-body ul { padding-left: 1.1rem; color: var(--text2); font-size: .9rem; display: grid; gap: .3rem; }
+.spotlight-body li::marker { color: var(--accent); }
+.live-badge { align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; background: #fcd34d; color: #1e1b4b; font-weight: 700; font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; padding: .3rem .8rem; border-radius: 1rem; }
+.live-badge::before { content: ""; width: .55rem; height: .55rem; border-radius: 50%; background: #16a34a; animation: live-pulse 1.6s ease-out infinite; }
+@keyframes live-pulse { 0% { box-shadow: 0 0 0 0 #16a34aaa; } 70%, 100% { box-shadow: 0 0 0 .5rem #16a34a00; } }
+@media (prefers-reduced-motion: reduce) { .live-badge::before { animation: none; } }
+@media (max-width: 860px) { .spotlight { grid-template-columns: minmax(0, 1fr); } .spotlight-media img, .spotlight-media svg { min-height: 0; aspect-ratio: 2 / 1; } }
+
 /* competencies */
 /* Flex so a part-filled last row is centred and its cards keep the width of the full rows above */
 .skills-grid { --cols: 5; --gap: 1rem; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap); }

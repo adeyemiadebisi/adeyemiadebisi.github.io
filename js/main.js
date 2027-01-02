@@ -154,6 +154,25 @@ const tlItem = (date, title, org, body) => `<div class="timeline-item"><div clas
   ${body || ""}</div></div>`;
 
 /* ---------- home page ---------- */
+/* ---------- current-project spotlight (both pages) ---------- */
+{
+  const box = $("current"), c = S.current, p = c && S.projects.find((x) => x.id === c.id);
+  if (box && p) {
+    const links = [...(p.link ? [[p.linkText || "View Project", p.link]] : []), ...(p.links || [])];
+    box.innerHTML = `<article class="spotlight">
+      <a class="spotlight-media" ${links[0] ? `href="${esc(links[0][1])}" target="_blank" rel="noopener"` : ""} tabindex="-1" aria-hidden="true">
+        ${c.image || p.image ? `<img src="${esc(c.image || p.image)}" alt="">` : cover(p)}</a>
+      <div class="spotlight-body">
+        <span class="live-badge">${esc(c.status || "Current project")}</span>
+        <h2>${esc(c.title || p.title)}</h2>
+        <p>${esc(c.text || p.text)}</p>
+        ${c.points?.length ? `<ul>${c.points.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
+        <div class="project-tags">${p.tools.map((t) => `<span>${esc(t)}</span>`).join("")}</div>
+        <div class="project-acts">${links.map(([l, u]) => `<a class="btn-solid" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} <i class="fa-solid fa-arrow-up-right-from-square"></i></a>`).join("")}</div>
+      </div></article>`;
+  } else if (box) box.remove();
+}
+
 if ($("home")) {
   const ini = S.short.split(" ").map((w) => w[0]).join("");
   $("photo").innerHTML = S.photo ? `<img src="${esc(S.photo)}" alt="${esc(S.name)}">` : esc(ini);
