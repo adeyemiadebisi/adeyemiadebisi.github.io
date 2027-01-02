@@ -121,7 +121,9 @@ function cover(p) {
 }
 
 function card(p) {
-  return `<article class="project-card" id="p-${esc(p.id)}">
+  const cur = S.current?.id === p.id;
+  return `<article class="project-card${cur ? " is-current" : ""}" id="p-${esc(p.id)}">
+    ${cur ? `<span class="live-badge card-badge">${esc(S.current.status || "Current project")}</span>` : ""}
     ${p.image ? `<img class="project-image" src="${esc(p.image)}" alt="${esc(p.title)}" style="object-fit:cover;object-position:top">` : cover(p)}
     <div class="project-content">
       <span class="project-date">${esc(p.meta)}</span>
@@ -154,25 +156,6 @@ const tlItem = (date, title, org, body) => `<div class="timeline-item"><div clas
   ${body || ""}</div></div>`;
 
 /* ---------- home page ---------- */
-/* ---------- current-project spotlight (both pages) ---------- */
-{
-  const box = $("current"), c = S.current, p = c && S.projects.find((x) => x.id === c.id);
-  if (box && p) {
-    const links = [...(p.link ? [[p.linkText || "View Project", p.link]] : []), ...(p.links || [])];
-    box.innerHTML = `<article class="spotlight">
-      <a class="spotlight-media" ${links[0] ? `href="${esc(links[0][1])}" target="_blank" rel="noopener"` : ""} tabindex="-1" aria-hidden="true">
-        ${c.image || p.image ? `<img src="${esc(c.image || p.image)}" alt="">` : cover(p)}</a>
-      <div class="spotlight-body">
-        <span class="live-badge">${esc(c.status || "Current project")}</span>
-        <h2>${esc(c.title || p.title)}</h2>
-        <p>${esc(c.text || p.text)}</p>
-        ${c.points?.length ? `<ul>${c.points.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
-        <div class="project-tags">${p.tools.map((t) => `<span>${esc(t)}</span>`).join("")}</div>
-        <div class="project-acts">${links.map(([l, u]) => `<a class="btn-solid" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)} <i class="fa-solid fa-arrow-up-right-from-square"></i></a>`).join("")}</div>
-      </div></article>`;
-  } else if (box) box.remove();
-}
-
 if ($("home")) {
   const ini = S.short.split(" ").map((w) => w[0]).join("");
   $("photo").innerHTML = S.photo ? `<img src="${esc(S.photo)}" alt="${esc(S.name)}">` : esc(ini);
@@ -187,7 +170,9 @@ if ($("home")) {
 
   $("edu").innerHTML = S.education.map((e) => tlItem(e.when, e.degree, e.school, `<p class="timeline-description">${esc(e.note)}</p>`)).join("");
 
-  $("featured").innerHTML = S.projects.filter((p) => p.featured).slice(0, 6).map(card).join("");
+  // current project first, then the featured ones (6 cards = two full rows)
+  const curP = S.projects.find((p) => p.id === S.current?.id);
+  $("featured").innerHTML = [curP, ...S.projects.filter((p) => p.featured && p !== curP)].filter(Boolean).slice(0, 6).map(card).join("");
 
   $("pubs").innerHTML = S.publications.map((p) => `<article class="pub-card${p.image ? " has-thumb" : ""}">
     ${p.image ? (p.link ? `<a class="pub-thumb" href="${esc(p.link)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">` : `<div class="pub-thumb">`)

@@ -15,20 +15,8 @@ window.SITE = {
   photo: "assets/michael-adeyemi.jpg",
   cv: "", // e.g. "assets/Michael-Adeyemi-CV.pdf" once you add the file
 
-  // Spotlight shown near the top of both pages. Change id to feature a different project.
-  current: {
-    id: "vaccination",
-    status: "Current project",
-    title: "Ama Geospatial Dashboard Monitoring System",
-    image: "assets/projects/ama-platform.jpg", // screenshot of the live platform
-    text: "What started as a vaccination coverage dashboard is now a multi-project monitoring platform I am building and running. Each field data project gets its own dashboard and map, with secure sign-in and live updates.",
-    points: [
-      "Projects, each with its own dashboard, map and widget builder",
-      "Data validation by assigned area, with role-based accounts",
-      "Live sync from ArcGIS Online feature services",
-      "FastAPI + React + PostgreSQL, deployed on Vercel"
-    ]
-  },
+  // The project I'm working on now: shown first under Featured Projects with a "Current project" badge.
+  current: { id: "vaccination", status: "Current project" },
 
   stats: [
     ["75+", "GIS project plans delivered"],
@@ -153,10 +141,13 @@ window.SITE = {
       text: "A web platform for reporting and mapping animal disease cases, with dashboards for field officers and administrators.",
       more: "", tools: ["FastAPI", "React", "PostgreSQL"], link: "",
       links: [["View Dashboard", "https://milsat-4irt-zoonotic-db.vercel.app"], ["FastAPI Docs", "https://milsat-4irt-zoonotic-db.vercel.app/docs"]], image: "assets/projects/livestock.svg" },
-    { id: "vaccination", cat: "dev", meta: "FastAPI · React",
+    { id: "vaccination", cat: "dev", meta: "FastAPI · React · PostgreSQL · Vercel",
       title: "Vaccination coverage dashboard",
-      text: "An interactive dashboard for tracking vaccination activity by area, with filters, charts and a map.",
-      more: "", tools: ["FastAPI", "React"], link: "https://vaccination-monitoring-dashboard.vercel.app/", linkText: "View Dashboard", image: "assets/projects/vaccination.svg" },
+      text: "Started as a vaccination coverage dashboard and grew into the Ama Geospatial Dashboard Monitoring System: dashboards, maps and data validation for field data projects.",
+      more: "Each project gets its own dashboard, map and widget builder. Data is validated by assigned area with role-based accounts, and synced live from ArcGIS Online feature services.",
+      tools: ["FastAPI", "React", "PostgreSQL"], link: "",
+      links: [["View Dashboard", "https://vaccination-monitoring-dashboard.vercel.app/"], ["FastAPI Docs", "https://vaccination-monitoring-dashboard.vercel.app/docs"]],
+      image: "assets/projects/vaccination-live.jpg" },
     { id: "puapi", cat: "dev", meta: "Python · FastAPI",
       title: "Polling unit search API",
       text: "A searchable API over a national polling unit dataset, filterable by state, LGA and ward.",
