@@ -166,7 +166,7 @@ window.SITE = {
       text: "An automated job that appends new and updates changed survey records into a hosted feature service, using key and fill rules.",
       more: "", tools: ["ArcPy", "ArcGIS Online"], link: "", image: "assets/projects/sync.svg" },
 
-    { id: "drought", cat: "ana", meta: "In progress · M.Sc. thesis",
+    { id: "drought", cat: "ana", meta: "Completed · M.Sc. thesis, University of Lagos",
       title: "Drought monitoring & prediction, Yobe State",
       text: "Spatio-temporal monitoring and machine-learning prediction of meteorological and agricultural drought using SPEI, VHI, EVI and crop yield.",
       more: "Published: “Integrating vegetation health indices and machine learning for early prediction of agricultural drought”, Hydrological Sciences Journal, Oct 2026. XGBoost reached 86.9% accuracy; all three models point to the northern LGAs as the highest-risk zone by 2030.",
